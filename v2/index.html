@@ -1,0 +1,19 @@
+﻿<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F1EFEA">
+<title>Ad2iction 艾迪英特 — 數據力 ＋ 科技力</title>
+<meta name="description" content="穿過九個點，探索艾迪英特的真實受眾數據、行銷科技工具與 DMC 數據行銷顧問服務。">
+<link rel="icon" href="/icon.png">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#f1efea}
+canvas{display:block;width:100%;height:100%;touch-action:pinch-zoom;outline:none}
+#reader{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;top:0;left:0}
+#loading{position:fixed;inset:0;display:grid;place-content:center;pointer-events:none}
+#loading img{width:160px}#loading[hidden]{display:none}
+</style></head>
+<body><canvas id="screen" aria-hidden="true"></canvas>
+<div id="loading"><img src="/logosvg.svg" alt="Ad2iction"></div>
+<main id="reader"><h1></h1><div aria-live="polite" aria-atomic="true"></div><nav></nav><span role="status"></span></main>
+<noscript>請開啟 JavaScript 或來信 contact@ad2iction.com</noscript>
+<script type="module" src="./main.js"></script></body></html>
